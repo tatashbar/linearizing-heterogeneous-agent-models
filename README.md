@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.0, 13 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25167769 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25167770 .
+
 ## What this is
 
 A text in macroeconomic theory (`paper/linearizing_ha_models.pdf`, 100 pages, with its LaTeX source
