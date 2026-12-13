@@ -1,0 +1,56 @@
+B*=0.236842, r*=3.1111 > 1/beta=1.1111: True
+ B      rho=1-bR  identity  dW(exact)  dW/rho  Hsave_min@dW  Gamma   c_k(dW)  2Gc_k*dW  bounds lo<=rho<=hi
+0.1500 0.400000 0.400000 0.237056 0.5926 -0.5530@dM (H-saving binds: dW=dH) 2.863 2.1573 2.9278  0.40000<=0.40000<=0.77407
+0.2000 0.227460 0.227460 0.227409 0.9998 +0.2238@dM  4.935 0.7333 1.6459  0.16970<=0.22746<=0.32840
+0.2200 0.123285 0.123285 0.121766 0.9877 +0.3717@dM  6.777 0.3060 0.5049  0.07758<=0.12328<=0.15012
+0.2300 0.055814 0.055814 0.054751 0.9810 +0.4339@dM  8.328 0.1954 0.1782  0.03152<=0.05581<=0.06099
+0.2350 0.016009 0.016009 0.015646 0.9773 +0.4631@dM  9.420 0.1545 0.0456  0.00848<=0.01601<=0.01642
+0.2365 0.003035 0.003035 0.002963 0.9762 +0.4717@dM  9.810 0.1437 0.0084  0.00158<=0.00303<=0.00305
+0.2368 0.000375 0.000375 0.000366 0.9760 +0.4734@dM  9.892 0.1416 0.0010  0.00019<=0.00038<=0.00038
+H-saving at the worst corner at delta_M; it is < 0 (so the L-margin characterization fails) iff B < B_H:
+  B_H = 0.17847 (rho = 0.3125);  sufficient closed-form condition s_H at delta=rho/beta > 0 holds iff B > 0.18277 (rho = 0.2971)
+asymptotic kappa* = 2w*/G* = 0.9759
+eps=+1e-04: dR_t/eps t=1..6: [-6.3632 -2.2721 -0.8114 -0.2898 -0.1035 -0.037 ]  max resid 3.6e-12
+eps=-1e-04: dR_t/eps t=1..6: [-2.3462  1.2788  0.4567  0.1631  0.0583  0.0208]  max resid 1.1e-12
+eps=+1e-03: dR_t/eps t=1..6: [-6.3306 -2.2563 -0.8052 -0.2875 -0.1027 -0.0367]  max resid 5.6e-13
+eps=-1e-03: dR_t/eps t=1..6: [-2.3506  1.2799  0.4569  0.1632  0.0583  0.0208]  max resid 1.7e-12
+constrained-regime (linear SSJ) IRF  : [-6.3668 -2.2739 -0.8121 -0.29   -0.1036 -0.037 ]
+eps<0: savings/|eps| of the cohort that is L at t, t=0..5: [(0, np.float64(1.2632)), (1, np.float64(0.0)), (2, np.float64(0.0)), (3, np.float64(0.0)), (4, np.float64(0.0)), (5, np.float64(0.0))]
+closed form D^-: r1=-2.3457, r2=1.2787, then x rho_W=0.3571; kappa_x=0.5385; x/|eps|=1.2632
+closed form D^+: r1=-6.3668; gap in r1 = 4.0212 = 2kx/(a'(a'+kx)) = 4.0212
+B=0.22 rho=0.1233:
+    eps=-2.47e-03: err/|eps|=0.064  err/eps^2=26.1  (resid 8e-17)
+    eps=-6.16e-02: err/|eps|=0.766  err/eps^2=12.4  (resid 8e-17)
+    eps=-2.47e-01: err/|eps|=2.426  err/eps^2=9.8  (resid 3e-16)
+    eps=-6.16e-01: DROPPED (fsolve not converged, resid 2e-01)
+    eps=+2.47e-01: DROPPED (fsolve not converged, resid 3e-02)
+B=0.235 rho=0.0160:
+    eps=-3.20e-04: err/|eps|=0.011  err/eps^2=35.0  (resid 3e-17)
+    eps=-8.00e-03: err/|eps|=1.572  err/eps^2=196.4  (resid 0e+00)
+    eps=-3.20e-02: err/|eps|=3.109  err/eps^2=97.1  (resid 1e-16)
+    eps=-8.00e-02: err/|eps|=3.304  err/eps^2=41.3  (resid 1e-16)
+    eps=+3.20e-02: err/|eps|=0.947  err/eps^2=29.6  (resid 1e-16)
+B=0.2365 rho=0.0030:
+    eps=-6.07e-05: err/|eps|=0.002  err/eps^2=36.2  (resid 6e-17)
+    eps=-1.52e-03: err/|eps|=1.756  err/eps^2=1157.1  (resid 1e-16)
+    eps=-6.07e-03: err/|eps|=3.400  err/eps^2=560.1  (resid 6e-17)
+    eps=-1.52e-02: err/|eps|=3.686  err/eps^2=242.9  (resid 6e-17)
+    eps=+6.07e-03: err/|eps|=0.212  err/eps^2=35.0  (resid 6e-17)
+explicit bounds: B, lo <= dW <= hi, dW/rho, (lo/rho, hi/rho)
+  0.2: 0.182626 <= 0.227409 <= 0.252734  ok=True  ratios 0.8029,0.9998,1.1111
+  0.22: 0.108584 <= 0.121766 <= 0.136162  ok=True  ratios 0.8808,0.9877,1.1044
+  0.23: 0.052036 <= 0.054751 <= 0.057464  ok=True  ratios 0.9323,0.9810,1.0296
+  0.235: 0.015422 <= 0.015646 <= 0.015859  ok=True  ratios 0.9633,0.9773,0.9906
+  0.2365: 0.002954 <= 0.002963 <= 0.002970  ok=True  ratios 0.9735,0.9762,0.9787
+  0.2368: 0.000366 <= 0.000366 <= 0.000366  ok=True  ratios 0.9756,0.9760,0.9763
+
+Constants of the laboratory corollary at B*: dM_-1=13.7524 > dM_0=11.9989 > dM_t(t>=1)=[2.7774, 0.9919, 0.3543]
+  kappa_c = 2w*/dM_-1 = 0.2763 (switch eps_c ~ -kappa_c rho);  Delta* = D-_1 - D+_1 = 4.0212;  predicted lim rho*sup err/eps^2 = Delta*/(4 kappa_c) = 3.6382
+  B      rho     eps_c/rho(num)  rho*sup_{|eps|<=.02} err/eps^2 (grid; converged points only)
+  0.2000  0.2275  -0.3302         4.675   (2 kappa_c rho = 0.1257 > eps0=.02)
+  0.2200  0.1233  -0.3039         3.538   (2 kappa_c rho = 0.0681 > eps0=.02)
+  0.2300  0.0558  -0.2884         1.847   (2 kappa_c rho = 0.0308 > eps0=.02)
+  0.2350  0.0160  -0.2797         3.226   (2 kappa_c rho = 0.0088 <= eps0=.02)
+  0.2360  0.0074  -0.2779         3.445   (2 kappa_c rho = 0.0041 <= eps0=.02)
+  0.2365  0.0030  -0.2770         3.557   (2 kappa_c rho = 0.0017 <= eps0=.02)
+  0.2368  0.0004  -0.2764         3.626   (2 kappa_c rho = 0.0002 <= eps0=.02)

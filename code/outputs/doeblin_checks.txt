@@ -1,0 +1,28 @@
+lambda_K=0.9972  Abar_K=508.39
+beta=0.9000 bR=0.9180: a*(e1)=0.1274  min dissaving on [a*_min..Abar_K] = 0.1274  (inv. check max g(Abar_K,e) - Abar_K = -22.580 <= 0)
+beta=0.9125 bR=0.9307: a*(e1)=0.1204  min dissaving on [a*_min..Abar_K] = 0.1204  (inv. check max g(Abar_K,e) - Abar_K = -19.021 <= 0)
+beta=0.9250 bR=0.9435: a*(e1)=0.1132  min dissaving on [a*_min..Abar_K] = 0.1132  (inv. check max g(Abar_K,e) - Abar_K = -15.461 <= 0)
+beta=0.9375 bR=0.9563: a*(e1)=0.1060  min dissaving on [a*_min..Abar_K] = 0.1060  (inv. check max g(Abar_K,e) - Abar_K = -11.895 <= 0)
+beta=0.9500 bR=0.9690: a*(e1)=0.0984  min dissaving on [a*_min..Abar_K] = 0.0984  (inv. check max g(Abar_K,e) - Abar_K = -8.318 <= 0)
+beta=0.9625 bR=0.9818: a*(e1)=0.0904  min dissaving on [a*_min..Abar_K] = 0.0904  (inv. check max g(Abar_K,e) - Abar_K = -4.730 <= 0)
+beta=0.9750 bR=0.9945: a*(e1)=0.0807  min dissaving on [a*_min..Abar_K] = 0.0807  (inv. check max g(Abar_K,e) - Abar_K = -1.148 <= 0)
+a*_min=0.0807, eta0=0.0807, PROOF: N1=6297, N=6298, eta_K = pmin^(|E|-1) P(e1,e1)^N = 10^-1397.6 (prints as 0.000e+00 in float: underflow)
+PROOF (D5): N'=6299, eta'=10^-1397.6, ||sigma_bar|| <= N'/eta' = 10^1401.4  (weak-L1 constant: qualitative only)
+Note: the proof's eta_K is a worst case (Abar_K is crude); the actual hitting tail in g1r_out.txt was 0.987^n at beta=.95.
+beta=0.9000: e1-steps from Abar_K to b = 72;  sup of orbit of 0 (all-e_H) = 2.40
+beta=0.9125: e1-steps from Abar_K to b = 82;  sup of orbit of 0 (all-e_H) = 2.86
+beta=0.9250: e1-steps from Abar_K to b = 96;  sup of orbit of 0 (all-e_H) = 3.54
+beta=0.9375: e1-steps from Abar_K to b = 116;  sup of orbit of 0 (all-e_H) = 4.64
+beta=0.9500: e1-steps from Abar_K to b = 150;  sup of orbit of 0 (all-e_H) = 6.74
+beta=0.9625: e1-steps from Abar_K to b = 220;  sup of orbit of 0 (all-e_H) = 12.84
+beta=0.9750: e1-steps from Abar_K to b = 481;  sup of orbit of 0 (all-e_H) = 92.41
+NUMERICAL (measured, not proved) N1=481, N=482, eta_K=4.688e-108, rho=(1-eta_K)^(1/N) = 1 - 9.726e-111
+R7-1 check: virtual kinks a*(e;beta) vs the endpoints 0 and Abar_K (a crossing would be a sign change)
+beta=0.9000: a*(e1)=0.1274  a*(eH)=-0.5827 (virtual if <0)  phi_ss(b,eH)-b=0.3713
+beta=0.9125: a*(e1)=0.1204  a*(eH)=-0.5922 (virtual if <0)  phi_ss(b,eH)-b=0.3870
+beta=0.9250: a*(e1)=0.1132  a*(eH)=-0.6022 (virtual if <0)  phi_ss(b,eH)-b=0.4045
+beta=0.9375: a*(e1)=0.1060  a*(eH)=-0.6125 (virtual if <0)  phi_ss(b,eH)-b=0.4231
+beta=0.9500: a*(e1)=0.0984  a*(eH)=-0.6233 (virtual if <0)  phi_ss(b,eH)-b=0.4434
+beta=0.9625: a*(e1)=0.0904  a*(eH)=-0.6351 (virtual if <0)  phi_ss(b,eH)-b=0.4669
+beta=0.9750: a*(e1)=0.0807  a*(eH)=-0.6498 (virtual if <0)  phi_ss(b,eH)-b=0.4991
+[GRID SANITY, NOT PROOF] no crossing of 0 or Abar_K on the beta grid; min over K-grid of phi_ss(b,eH)-b = 0.3713 > 0. With N2 monotonicity of a*(e;.) and the endpoint values (numerical), C is empty in this design, so the no-kink term is <= rho/d_min on all of K; the always-constrained branch is vacuous here.

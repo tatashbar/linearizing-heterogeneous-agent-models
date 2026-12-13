@@ -1,0 +1,1 @@
+window 5: gamma=5 stored [0.9599,0.9601] -> certified [0.9598999999999999, 0.9601000000000001] (exact doubles; lo < real 0.9599, hi > real 0.9601) n=73 PASS=True worst slack=0.090000

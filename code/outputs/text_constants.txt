@@ -1,0 +1,30 @@
+== m = S (point)  (delta_0 in (A4) = 1e-4 )
+  theta    [0.990096, 0.990096]
+  lamU     [0.99513217, 0.99513217]
+  r0       [0.26095779, 0.26095779]
+  C1       [2.1461018e+16, 2.1461018e+16]
+  cs1      [8.1020291e+17, 8.1020291e+17]
+  cs2      [6.3999551e+32, 6.3999551e+32]
+  c_* (text, Lemma Hbox) upper bound: [6.39996e+32, 6.39996e+32]
+  r_theta = min{delta0, min(r0,1)/(C1+1)} (lower end): [1.21596e-17, 1.21596e-17]
+  checks 2*Cm*d0<=r0, theta<1, lamU<1: (True, True, True)
+== m in [1.00,1.04]  (delta_0 in (A4) = 1e-4 )
+  theta    [0.990096, 0.990096]
+  lamU     [0.99513217, 0.99513217]
+  r0       [0.25580585, 0.25580585]
+  C1       [2.6257406e+16, 2.6257406e+16]
+  cs1      [1.1118733e+18, 1.1118733e+18]
+  cs2      [1.0776555e+33, 1.0776555e+33]
+  c_* (text, Lemma Hbox) upper bound: [1.07766e+33, 1.07766e+33]
+  r_theta = min{delta0, min(r0,1)/(C1+1)} (lower end): [9.74224e-18, 9.74224e-18]
+  checks 2*Cm*d0<=r0, theta<1, lamU<1: (True, True, True)
+== m = S (point), delta_0(A4)=1e-12  (delta_0 in (A4) = 1e-12 )
+  theta    [0.99, 0.99]
+  lamU     [0.99498744, 0.99498744]
+  r0       [0.2610092, 0.2610092]
+  C1       [1.8356394e+16, 1.8356394e+16]
+  cs1      [6.9299622e+17, 6.9299622e+17]
+  cs2      [4.819513e+32, 4.819513e+32]
+  c_* (text, Lemma Hbox) upper bound: [4.81951e+32, 4.81951e+32]
+  r_theta = min{delta0, min(r0,1)/(C1+1)} (lower end): [1.4219e-17, 1.4219e-17]
+  checks 2*Cm*d0<=r0, theta<1, lamU<1: (True, True, True)

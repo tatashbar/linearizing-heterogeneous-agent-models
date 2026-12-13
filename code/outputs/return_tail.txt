@@ -1,0 +1,10 @@
+gamma=2.0 beta in [0.96,0.96] R=1.031250 bR in [0.990000,0.990000]; a*(e;beta_hi)=[ 0.03297  0.02129  0.00783 -0.03522 -0.13766 -0.30092 -0.53124] a*(e;beta_lo)=[ 0.03297  0.02129  0.00783 -0.03522 -0.13766 -0.30092 -0.53124] [9s]
+invariance: max_j g(AMAX,e_j)+DELTA = 149.680 <= 150.0
+tables recomputed here differ in the last bit from hpol_g2_n6000_b0.96_0.96_d0.001.npz (floating-point library); the certified tables (table md5 2912c400abfbaada43377c04ccc7c1dc) are used
+[up] |reach(Zset)|=34174  max asset reached=87.01  rho(Q)~0.998237  [29s]
+[lo] |reach(Zset)|=32977  max asset reached=77.23  rho(Q)~0.998078  [47s]
+[cond. on H-pol] upper chain: Qh <= rho h holds with rho_T = 0.9982367471769896  (h_min=1.358e-01) [47s]
+[cond. on H-pol] Zset = {0} x Z1; E_z tau_Zset per z: lo ['[126.68595777065272291587402865726866 +/- 1.94e-33]'] hi ['[137.04261818636604950264687356917672 +/- 1.20e-33]']
+[given H-pol tables] mu(z) in [[0.0072970001101415540401639105509358729 +/- 5.42e-40], [0.0078935346710671808108235632125865934 +/- 8.77e-39]]
+[given H-pol tables] K0 (k>=1) <= [0.99999999899601378779772480099653013 +/- 2.69e-36];  C_T = mu_hi*max(K0,1)/(1-rho_T) <= [4.4766890873826408424672695624893797 +/- 7.17e-36] (valid n>=0);  rho_T = 0.9982367471769896  (1-rho_T = 1.7633e-03)
+[num ] lower-chain rho(Q)~0.998078  (true tail rate lies in [rho_lo, rho_up] numerically); done [49s]

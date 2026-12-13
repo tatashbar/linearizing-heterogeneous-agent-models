@@ -1,0 +1,7 @@
+rbar (fixed rational) = [0.00152177400000 +/- 3e-19]
+denominators on box: lower bounds ['[0.999328 +/- 3.17e-7]', '[0.999317 +/- 5.33e-8]', '[0.999328 +/- 3.17e-7]', '[0.662353 +/- 3.80e-7]'] all > 0: True
+gamma = [0.35821180 +/- 4.19e-9]  box invariance: True  eb*Cinf = [+/- 2.30] < c0 = [5.7301587 +/- 3.02e-8] : True
+kappa_H(0.7) in [+/- 0.124]  Ahat in [+/- 2.21e+2]  C_E in [600.9594333 +/- 4.66e-8]
+eps0 = min(dz, kappa_H/(Ahat*C_E)): ball for the ratio [+/- 1.45e-4]
+RIGOROUS LOWER BOUND eps0 >= [5.373946124e-7 +/- 3.46e-17]
+5.37e-7 <= eps0: True

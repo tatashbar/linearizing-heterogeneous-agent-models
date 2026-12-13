@@ -1,0 +1,1 @@
+{"n": 60, "max_float_absD2": 1.3274468954715957e-05, "max_ratio_float_over_cert": 0.5741658702278225, "violations": 0}

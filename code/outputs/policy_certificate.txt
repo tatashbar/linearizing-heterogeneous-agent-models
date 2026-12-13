@@ -1,0 +1,19 @@
+EGM init: 564 its [0.4s]
+newton 0: ||Kv-v||=4.915e-04 (rel 2.37e-04) [0.5s]
+newton 1: ||Kv-v||=2.955e-06 (rel 1.51e-06) [0.7s]
+newton 2: ||Kv-v||=1.222e-10 (rel 6.63e-11) [0.8s]
+newton 3: ||Kv-v||=2.220e-15 (rel 1.11e-15) [1.0s]
+newton 4: ||Kv-v||=2.220e-15 (rel 1.11e-15) [1.2s]
+newton 5: ||Kv-v||=1.776e-15 (rel 1.11e-15) [1.3s]
+newton 6: ||Kv-v||=1.776e-15 (rel 1.55e-15) [1.5s]
+newton 7: ||Kv-v||=1.776e-15 (rel 1.78e-15) [1.6s]
+newton 8: ||Kv-v||=1.332e-15 (rel 1.44e-15) [1.8s]
+newton 9: ||Kv-v||=8.882e-16 (rel 1.55e-15) [1.9s]
+vhat: float residual 8.882e-16
+[rig] r = ||K vhat - vhat|| <= 7.5939e-14;  beta R <= np.float64(0.9900000000000001);  eps = r/(1-beta R) <= 7.5939e-12  [2.1s]
+[rig] cash nodes: constrained 1366, unconstrained 19641, ambiguous 0; max c width 3.532e-07; max rel c width 2.980e-08; eval-point straddles 0, min rel cell margin 4.521e-06 [2.6s]
+[rig] Ag states: constrained 46, unconstrained 8361, ambiguous 0; max g width 2.650e-09; cash-eval straddles 0 (min rel margin 1.658e-06); lottery straddles 0 (min rel margin 3.795e-06); g>=Ag_top: 0
+[rig] grid kinks a*(e_i) (constrained iff a <= a*): [('0.0329650753', '0.0329650753'), ('0.0212907318', '0.0212907318'), ('0.0078248698', '0.0078248698'), ('-0.0352227596', '-0.0352227596'), ('-0.1376645265', '-0.1376645265'), ('-0.3009212171', '-0.3009212171'), ('-0.5312386931', '-0.5312386931')]
+[rig] relative distance of a*(e_i) to nearest Ag node (grid-(N) margin; None = no kink above b): [0.11331017701261531, 0.016490910513541186, 0.32113488925767186, None, None, None, None]
+{"r": 7.593925488436072e-14, "eps": 7.593925488436153e-12, "bR_hi": 0.9900000000000001, "NX": 3001, "N_v": 21007, "NA": 1201, "N_states": 8407, "nodes_constrained": 1366, "nodes_unconstrained": 19641, "nodes_ambiguous": 0, "cnode_width_max": 3.531654435562359e-07, "g_width_max": 2.6504523020776105e-09, "A_ambiguous": 0, "cash_straddles_nodes": 0, "cash_margin_nodes": 4.521100421256022e-06, "cash_straddles_A": 0, "cash_margin_A": 1.6579462925616945e-06, "lottery_straddles": 0, "lottery_margin": 3.795314432254938e-06, "g_at_top": 0, "astar": [[0.03296507525670509, 0.032965075258042334], [0.021290731812270834, 0.021290731814506688], [0.00782486975487502, 0.007824869758675353], [-0.03522275963719185, -0.03522275963119872], [-0.13766452646416022, -0.13766452645580457], [-0.30092121713744946, -0.3009212171266124], [-0.5312386930904012, -0.531238693076996]], "astar_Ag_rel_margin": [0.11331017701261531, 0.016490910513541186, 0.32113488925767186, null, null, null, null], "time_s": 3.0217442512512207}
+done [3.0s]

@@ -1,0 +1,14 @@
+pmin = 4.147143544476148e-33 (smallest Arb-lower Tauchen entry, rounded down); 2^-1022 = 2.2250738585072014e-308
+n=1: min positive u_(n-1) = 1.000e+00, pmin*umin = 4.147e-33; min positive u_n = 1.210e-04
+n=2: min positive u_(n-1) = 1.210e-04, pmin*umin = 5.017e-37; min positive u_n = 1.436e-11
+n=5: min positive u_(n-1) = 4.182e-18, pmin*umin = 1.734e-50; min positive u_n = 2.705e-26
+n=10: min positive u_(n-1) = 7.967e-37, pmin*umin = 3.304e-69; min positive u_n = 5.392e-37
+n=50: min positive u_(n-1) = 1.319e-43, pmin*umin = 5.471e-76; min positive u_n = 8.928e-44
+n=100: min positive u_(n-1) = 4.406e-52, pmin*umin = 1.827e-84; min positive u_n = 2.982e-52
+n=200: min positive u_(n-1) = 4.915e-69, pmin*umin = 2.038e-101; min positive u_n = 3.326e-69
+n=300: min positive u_(n-1) = 1.677e-05, pmin*umin = 6.954e-38; min positive u_n = 1.901e-05
+n=400: min positive u_(n-1) = 3.448e-03, pmin*umin = 1.430e-35; min positive u_n = 3.504e-03
+n=495: min positive u_(n-1) = 6.694e-03, pmin*umin = 2.776e-35; min positive u_n = 6.707e-03
+n=501: min positive u_(n-1) = 6.771e-03, pmin*umin = 2.808e-35; min positive u_n = 6.783e-03
+n=550: min positive u_(n-1) = 7.131e-03, pmin*umin = 2.957e-35; min positive u_n = 7.135e-03
+worst step 210: pmin*umin = 4.111e-103 (umin = 9.914e-71); all 550 steps clear of the subnormal range: True; margin factor 1.848e+205

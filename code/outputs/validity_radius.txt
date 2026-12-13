@@ -1,0 +1,47 @@
+R = 1.03125
+
+======== gamma=2  C1=2.159020e+04 (printed 2.1590e+04)  branch_u=(C1+lam)/c0=4.574405e+05
+  L_Θ (i) rebuilt=2.624375e+03  gate printed=2.6230e+03  L_Θ (ii) clo=0.534: 2.613273e+03  (ii) precise e1: 2.612395e+03
+  factor L_ii/L_i = 0.995770
+  c_* v1 (stale, gate L_Θ printed) = 4.177827e+13
+  c_* v3 (i)  L_Θ(i), crude c_hi: 2.090105e+13   active=constrained  branch_c=2.090105e+13  v3/v1=0.500285
+  c_* v3 (ii) L_Θ(ii):           2.081264e+13   active=constrained  branch_c=2.081264e+13  (ii)/(i)=0.995770
+    c_hi=4.4857  κ_u=2.215850e-02  c_* v3 (i)=2.479810e+09  (ii)=2.469320e+09
+    c_hi=0.5340  κ_u=1.313428e+01  c_* v3 (i)=4.183623e+06  (ii)=4.165925e+06
+    c_hi=1.0000  κ_u=2.000000e+00  c_* v3 (i)=2.747443e+07  (ii)=2.735821e+07
+    v3(i) crude: δ_lin=5.7892e-18  =5.7892e-14 bp  %TFP=6.0241e-17  25bp/δ=4.3184e+14 (14.64 orders)  1%TFP/δ=1.6600e+14 (14.22)
+             ā/c_*=4.1534e-12  1/C_η=5.6497e-22  K_triv*1e-4=32.73
+    v3(ii) crude: δ_lin=5.8138e-18  =5.8138e-14 bp  %TFP=6.0497e-17  25bp/δ=4.3001e+14 (14.63 orders)  1%TFP/δ=1.6530e+14 (14.22)
+             ā/c_*=4.1710e-12  1/C_η=5.6497e-22  K_triv*1e-4=32.73
+    v3(i) tight: δ_lin=4.8794e-14  =4.8794e-10 bp  %TFP=5.0774e-13  25bp/δ=5.1236e+10 (10.71 orders)  1%TFP/δ=1.9695e+10 (10.29)
+             ā/c_*=3.5007e-08  1/C_η=5.6497e-22  K_triv*1e-4=32.73
+  F-term const (η_K/r units): v1 4.0676e+29  v3(i) 2.0350e+29
+  K_loc part ‖DF^-1‖ C_η = 1.1983e+20
+  F-term * ‖DF^-1‖ (same row units): v3(i) 1.3777e+28
+
+======== gamma=5  C1=2.338670e+05 (printed 2.3410e+05)  branch_u=(C1+lam)/c0=3.808925e+06
+  L_Θ (i) rebuilt=1.613488e+05  gate printed=1.6130e+05  L_Θ (ii) clo=0.534: 1.603469e+05  (ii) precise e1: 1.603315e+05
+  factor L_ii/L_i = 0.993790
+  c_* v1 (stale, gate L_Θ printed) = 7.158471e+24
+  c_* v3 (i)  L_Θ(i), crude c_hi: 3.580334e+24   active=constrained  branch_c=3.580334e+24  v3/v1=0.500153
+  c_* v3 (ii) L_Θ(ii):           3.558101e+24   active=constrained  branch_c=3.558101e+24  (ii)/(i)=0.993790
+    c_hi=10.2251  κ_u=4.374938e-06  c_* v3 (i)=8.363779e+15  (ii)=8.311843e+15
+    c_hi=0.5340  κ_u=2.156366e+02  c_* v3 (i)=1.696883e+08  (ii)=1.686346e+08
+    c_hi=1.0000  κ_u=5.000000e+00  c_* v3 (i)=7.318203e+09  (ii)=7.272759e+09
+    v3(i) crude: δ_lin=2.0892e-28  =2.0892e-24 bp  %TFP=2.0892e-27  25bp/δ=1.1966e+25 (25.08 orders)  1%TFP/δ=4.7865e+24 (24.68)
+             ā/c_*=7.5543e-23  1/C_η=2.1322e-34  K_triv*1e-4=9784.00
+    v3(ii) crude: δ_lin=2.1022e-28  =2.1022e-24 bp  %TFP=2.1022e-27  25bp/δ=1.1892e+25 (25.08 orders)  1%TFP/δ=4.7568e+24 (24.68)
+             ā/c_*=7.6015e-23  1/C_η=2.1322e-34  K_triv*1e-4=9784.00
+    v3(i) tight: δ_lin=8.9433e-20  =8.9433e-16 bp  %TFP=8.9433e-19  25bp/δ=2.7954e+16 (16.45 orders)  1%TFP/δ=1.1182e+16 (16.05)
+             ā/c_*=3.2338e-14  1/C_η=2.1322e-34  K_triv*1e-4=9784.00
+  F-term const (η_K/r units): v1 9.5651e+50  v3(i) 4.7840e+50
+  K_loc part ‖DF^-1‖ C_η = 8.3013e+31
+  F-term * ‖DF^-1‖ (same row units): v3(i) 8.4678e+48
+
+======== 2b arb (γ=2, 120 bits, H-pol plug-ins) ========
+  L_Θ (i) in [2.62e+3 +/- 7.17];  L_Θ (ii) in [2.61e+3 +/- 6.05];  (C1+λ)/c0 in [5e+5 +/- 5.37e+4]
+  stale v1 c_* in [4e+13 +/- 2.90e+12]   [was reported as [3.7e13, 4.3e13]]
+  v3 (i)  c_* in [2.1e+13 +/- 5.44e+11]
+  v3 (ii) c_* in [2.1e+13 +/- 6.30e+11]
+  tight c_hi in [4.49 +/- 4.62e-3]; v3 (i) tight c_* in [2.5e+9 +/- 7.32e+7]
+  v3 (ii) tight c_* in [2.5e+9 +/- 8.35e+7]

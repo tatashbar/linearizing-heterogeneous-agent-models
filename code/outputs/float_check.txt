@@ -1,0 +1,3 @@
+max |dK/dR| (FD) = 1.6386969581283495  certified kappa_R = 1.992372440841113
+||K(v+dv)-K(v)||/||dv|| (FD, random sign) = 0.9552012965839685  certified theta_U = 0.95521626538976
+max |dg/dR_c| (FD, i=6) = 115.77539908103063  certified Gam_c_max = 115.78

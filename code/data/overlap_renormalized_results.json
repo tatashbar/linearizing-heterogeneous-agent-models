@@ -1,0 +1,351 @@
+{
+ "title": "Overlap on the row-renormalized Tauchen-7 chain (n = 7 chain of the bridge theorem), all 7 windows, convention (i)",
+ "status": "Computer-assisted: binary64 interval arithmetic with outward widening",
+ "label_note": "Rounding model of Section 6. Same programs as for the lumped chain (policy_core.py unchanged; only tauchen_arb is the row-renormalized kernel).",
+ "convention": "bridge theorem (Section 9), n = 7: row-renormalized Tauchen-7, I_h=[-0.7,0.7], rho=.9, stationary sd .2, m=3, zbar=.6, h=.2; no endpoint lumping.",
+ "income_primary": "Convention (i), the certified economy: E_j = fl(e^{z_j}/m), m = sum_k pi_ren(k) e^{z_k} exact. The double vector E has mean 1+6.4e-18 under the exact stationary law, not exactly 1.",
+ "change_vs_lumped": {
+  "difference_is_float_level": false,
+  "max_row_L1_dP": 0.022215750071803257,
+  "row_L1_dP": [
+   0.022215750071803257,
+   9.09631789614051e-05,
+   2.4489061109325517e-09,
+   2.0335568486606345e-15,
+   2.4489061109325517e-09,
+   9.09631789614051e-05,
+   0.022215750071803257
+  ],
+  "max_abs_dP_entry": 0.011107875035901604,
+  "tail_mass_removed_per_row": [
+   0.03322871000847,
+   4.808294134442e-05,
+   1.224601218604e-09,
+   9.783028833776e-16,
+   1.224601218604e-09,
+   4.808294134442e-05,
+   0.03322871000847
+  ],
+  "tail_mass_rows_2_and_6": 4.81e-05,
+  "max_abs_dE_vs_old": 0.00025540400820056597,
+  "policy_shift_note": "At gamma=2, beta=.96, |g_new-g_old| reaches about 2.41e-3 in state 1 and 2.68e-3 in state 7 (grid [0,87]); a genuine rerun.",
+  "mean_of_fl_E_under_exact_pi": "1 + 6.440408529515927e-18"
+ },
+ "windows": [
+  {
+   "window": 0,
+   "gamma": 2,
+   "beta_lo": 0.96,
+   "beta_hi": 0.96,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 18.113797580418154,
+   "pass_rule_holds": true,
+   "s_lo": "19.385712043449075",
+   "max_l": "0.6239673844628337",
+   "min_u": "18.737764964880988",
+   "oc_file": "rig/oc_rig_x3_w0.json",
+   "euler": [
+    {
+     "beta": 0.96,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 170.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 3.630966111556333e-06,
+     "min_rel_margin_sub": 2.150343518803055e-06,
+     "used_by_OC": {
+      "super": true,
+      "sub": true
+     },
+     "file": "rig/rig_g2_b0.96000_s0.001_M170_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 1,
+   "gamma": 2,
+   "beta_lo": 0.9599,
+   "beta_hi": 0.9601,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 18.008085582068592,
+   "pass_rule_holds": true,
+   "s_lo": "19.28249910000248",
+   "max_l": "0.6250750561802922",
+   "min_u": "18.633160638248885",
+   "oc_file": "rig/oc_rig_x3_w1.json",
+   "euler": [
+    {
+     "beta": 0.9599,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 4.774799320150791e-06,
+     "min_rel_margin_sub": 2.1430378291942276e-06,
+     "used_by_OC": {
+      "super": true,
+      "sub": false
+     },
+     "file": "rig/rig_g2_b0.95990_s0.001_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    },
+    {
+     "beta": 0.9601,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 4.8066355953224615e-06,
+     "min_rel_margin_sub": 2.1576698328029664e-06,
+     "used_by_OC": {
+      "super": false,
+      "sub": true
+     },
+     "file": "rig/rig_g2_b0.96010_s0.001_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 2,
+   "gamma": 2,
+   "beta_lo": 0.95,
+   "beta_hi": 0.965,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 9.907402211464124,
+   "pass_rule_holds": true,
+   "s_lo": "11.305014326918311",
+   "max_l": "0.6836184591315109",
+   "min_u": "10.591020670595634",
+   "oc_file": "rig/oc_rig_x3_w2.json",
+   "euler": [
+    {
+     "beta": 0.95,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 3.386915992109607e-06,
+     "min_rel_margin_sub": 1.5088498204196554e-06,
+     "used_by_OC": {
+      "super": true,
+      "sub": false
+     },
+     "file": "rig/rig_g2_b0.95000_s0.001_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    },
+    {
+     "beta": 0.965,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": false,
+     "sub_pass": true,
+     "min_rel_margin_super": -0.0007808931407765618,
+     "min_rel_margin_sub": 2.543813807598383e-06,
+     "used_by_OC": {
+      "super": false,
+      "sub": true
+     },
+     "file": "rig/rig_g2_b0.96500_s0.001_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 3,
+   "gamma": 2,
+   "beta_lo": 0.93,
+   "beta_hi": 0.969,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 2.3096123257845536,
+   "pass_rule_holds": true,
+   "s_lo": "3.6384976034984766",
+   "max_l": "0.7391601328153421",
+   "min_u": "3.0487724585998954",
+   "oc_file": "rig/oc_rig_x3_w3.json",
+   "euler": [
+    {
+     "beta": 0.93,
+     "S": 0.001,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 1.4186308403552061e-06,
+     "min_rel_margin_sub": 6.085475354744574e-07,
+     "used_by_OC": {
+      "super": true,
+      "sub": false
+     },
+     "file": "rig/rig_g2_b0.93000_s0.001_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    },
+    {
+     "beta": 0.969,
+     "S": 0.05,
+     "H": 0.0,
+     "M1": 120.0,
+     "super_pass": false,
+     "sub_pass": true,
+     "min_rel_margin_super": -0.00404013788404145,
+     "min_rel_margin_sub": 3.125726300878817e-05,
+     "used_by_OC": {
+      "super": false,
+      "sub": true
+     },
+     "file": "rig/rig_g2_b0.96900_s0.05_M120_L100_H0_MS1e+300_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 4,
+   "gamma": 5,
+   "beta_lo": 0.96,
+   "beta_hi": 0.96,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 26.331398000251685,
+   "pass_rule_holds": true,
+   "s_lo": "27.58586367581394",
+   "max_l": "0.7291522633862646",
+   "min_u": "27.06055026363795",
+   "oc_file": "rig/oc_rig_x3_w4.json",
+   "euler": [
+    {
+     "beta": 0.96,
+     "S": 0.01,
+     "H": 0.0,
+     "M1": 600.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 6.001578349046355e-05,
+     "min_rel_margin_sub": 6.007414222541918e-05,
+     "used_by_OC": {
+      "super": true,
+      "sub": true
+     },
+     "file": "rig/rig_g5_b0.96000_s0.01_M600_L300_H0_MS600_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 5,
+   "gamma": 5,
+   "beta_lo": 0.9599,
+   "beta_hi": 0.9601,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 26.276784007336854,
+   "pass_rule_holds": true,
+   "s_lo": "27.532692718559584",
+   "max_l": "0.7296363908477931",
+   "min_u": "27.00642039818465",
+   "oc_file": "rig/oc_rig_x3_w5.json",
+   "euler": [
+    {
+     "beta": 0.9599,
+     "S": 0.01,
+     "H": 0.0,
+     "M1": 600.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 5.996944699759865e-05,
+     "min_rel_margin_sub": 6.0027698218778625e-05,
+     "used_by_OC": {
+      "super": true,
+      "sub": false
+     },
+     "file": "rig/rig_g5_b0.95990_s0.01_M600_L300_H0_MS600_Ccenter_st0123456_x3ren.json"
+    },
+    {
+     "beta": 0.9601,
+     "S": 0.01,
+     "H": 0.0,
+     "M1": 600.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 6.0062172203112496e-05,
+     "min_rel_margin_sub": 6.012064167193465e-05,
+     "used_by_OC": {
+      "super": false,
+      "sub": true
+     },
+     "file": "rig/rig_g5_b0.96010_s0.01_M600_L300_H0_MS600_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  },
+  {
+   "window": 6,
+   "gamma": 5,
+   "beta_lo": 0.95,
+   "beta_hi": 0.965,
+   "PASS": true,
+   "n": 73,
+   "n_fail": 0,
+   "pass_rule_gap": 21.329574527369818,
+   "pass_rule_holds": true,
+   "s_lo": "22.6920534798517",
+   "max_l": "0.7542122829722584",
+   "min_u": "22.083786810342076",
+   "oc_file": "rig/oc_rig_x3_w6.json",
+   "euler": [
+    {
+     "beta": 0.95,
+     "S": 0.01,
+     "H": 0.0,
+     "M1": 600.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 5.563213653725363e-05,
+     "min_rel_margin_sub": 5.568306860381789e-05,
+     "used_by_OC": {
+      "super": true,
+      "sub": false
+     },
+     "file": "rig/rig_g5_b0.95000_s0.01_M600_L300_H0_MS600_Ccenter_st0123456_x3ren.json"
+    },
+    {
+     "beta": 0.965,
+     "S": 0.01,
+     "H": 8.28,
+     "M1": 600.0,
+     "super_pass": true,
+     "sub_pass": true,
+     "min_rel_margin_super": 6.233522675658243e-05,
+     "min_rel_margin_sub": 2.5058355940466015e-05,
+     "used_by_OC": {
+      "super": false,
+      "sub": true
+     },
+     "file": "rig/rig_g5_b0.96500_s0.01_M600_L300_H8.28_MS1e+300_Ccenter_st0123456_x3ren.json"
+    }
+   ]
+  }
+ ],
+ "robustness": {
+  "lumped_points_on_convention_i_window0": {
+   "file": "rig/oc_rig_x3_oldpts_w0.json",
+   "oc_points_md5": "ed78e81a48ca364099dd163fd24c6667",
+   "PASS": true,
+   "tightest_onesided_leftover": 0.096316
+  },
+  "convention_ii_raw_ez_note": "One-line robustness only, not the certified economy: Window 0 also passes with e_j=e^{z_j} (tightest leftover 0.0818 on the lumped points; regenerated-points check also passes)."
+ },
+ "scope_not_included": [
+  "regeneration / Doeblin / TV (mu_D) chain on the new kernel",
+  "delta=1e-4 column",
+  "GE (Theorem B is PE only)",
+  "hypothesis (T_z)",
+  "convention (ii) on windows 1-6"
+ ]
+}

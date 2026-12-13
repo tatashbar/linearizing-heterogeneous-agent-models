@@ -1,0 +1,2 @@
+hpol_g2_n6000_b0.96_0.96_d0.001.npz {'delta': 0.001, 'NG': 6000, 'AMAX': 150.0, 'violations': {'Z': 0, 'U': 0, 'L': 0}, 'invariance_max_g_at_AMAX': 149.68041272117736, 'invariance_ok': True, 'min_slack_U': 1.8119917995218504e-07, 'min_slack_L': 0.0, 'ALL_OK': True} [0s]
+hpol_g2_n3000_b0.96_0.96_d0.001.npz {'delta': 0.001, 'NG': 3000, 'AMAX': 150.0, 'violations': {'Z': 0, 'U': 0, 'L': 0}, 'invariance_max_g_at_AMAX': 149.68041272117736, 'invariance_ok': True, 'min_slack_U': 3.8665664271742006e-07, 'min_slack_L': 0.0, 'ALL_OK': True} [0s]

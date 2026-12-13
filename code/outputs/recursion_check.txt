@@ -1,0 +1,2 @@
+max|J| 0.0044217012273861656 max|J-Jrec| 8.881782400105726e-10
+min distance of g* to nodes (unconstrained): 0.15

@@ -1,0 +1,32 @@
+{
+ "label": "CERTIFIED (outward-rounded; uses the fake-news lemma and the window and tail lemmas) fixed-cash-grid economy at P0",
+ "DeltaDF_e1": {
+  "window_upper": 267.3731136891231,
+  "row0_upper": 31.875315100771978,
+  "col0_upper": 85.50145989330412,
+  "interior_upper": 149.99633868199538,
+  "tail_upper": 8.503052501356134e-06,
+  "epsbar": 4.251526250678067e-06,
+  "total_upper": 267.37312219217563,
+  "window_float_sum": 267.37311365943873
+ },
+ "closings_recomputed": {
+  "beta_inf_upper": 0.7273694941559172,
+  "lhs_inf_upper": 0.011226562230089356,
+  "beta_1_upper": 3.1589360645889064,
+  "lhs_1_upper": 0.10710271234616685
+ },
+ "DFinv_inf_upper": 0.73562806844451,
+ "DFinv_1_upper": 3.53784932294877,
+ "DFinv_2_upper_schur": 1.613239369680929,
+ "V_DFinv_upper": 700.8586888196825,
+ "Re_a_lower": 25.877686615121842,
+ "Tinv_2_upper_from_Re_a": 0.03864333063743193,
+ "input_md5": {
+  "W1J_DF.npz": "3c2d9a62ef42b46bc0c2fca78baf446b",
+  "W1J_rho_eps.json": "ad311d9936591e048133f17cf475f0ec",
+  "l1_closing_N300_rerun.json": "80e8aa54b0d9568b2f128363781ba2d3"
+ },
+ "script_md5": "a95205b51f5995565fd6abca9a3578d1",
+ "secs": 0.69
+}

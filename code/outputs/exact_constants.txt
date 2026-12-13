@@ -1,0 +1,39 @@
+B* = beta*(y_H - y_L)/(2*(beta + 1)) | lab: 9/38
+check f(1/b;B*)=0: 0 | s_H(Rss,Rss)=2B at ss: 0
+c (rho ~ c(B*-B)) = 4*(beta + 1)**2/(beta*(beta*y_H + beta*y_L - y_H + 3*y_L)) | lab: 722/81  | text formula 2(1+1/b)/(B*(r*-1/b)): 0
+c2 = -8*(beta + 1)**3*(beta**2*y_H + beta**2*y_L + 4*beta*y_H + 4*beta*y_L - y_H + 7*y_L)/(beta**2*(beta*y_H + beta*y_L - y_H + 3*y_L)**3) | lab: -7421438/59049
+a' = beta**2*(beta*y_H + beta*y_L + 2*y_L)/(2*(beta + 1)**2) | b' = beta**2*(y_H - y_L)/(2*(beta + 1)**2) | rho_W = (y_H - y_L)/(beta*y_H + beta*y_L + 2*y_L) | lab: [567/1805, 81/722, 5/14]
+w* = (beta + 1)*(y_H + y_L)/2 | lab: 19/10
+dM*_-1 = 2*(beta + 1)**2*(beta*y_H + beta*y_L + 2*y_H)/(beta*(beta*y_H + beta*y_L + 2*y_L)) | lab: 1444/105
+dM*_0 = 2*(beta + 1)*(3*beta**2*y_H**2 + 2*beta**2*y_H*y_L - beta**2*y_L**2 + 4*beta*y_H**2 + 4*beta*y_H*y_L + 2*y_H**2 + 2*y_L**2)/(beta*(beta*y_H + beta*y_L + 2*y_L)**2) | lab: 10583/882
+dM*_1 = 4*(beta + 1)**3*(y_H - y_L)**2*(y_H + y_L)/(beta*(beta*y_H + beta*y_L + 2*y_L)**3) | lab: 34295/12348
+dM*_2 = 4*(beta + 1)**3*(y_H - y_L)**3*(y_H + y_L)/(beta*(beta*y_H + beta*y_L + 2*y_L)**4) | lab: 171475/172872
+dM*_3 = 4*(beta + 1)**3*(y_H - y_L)**4*(y_H + y_L)/(beta*(beta*y_H + beta*y_L + 2*y_L)**5) | lab: 857375/2420208
+U0 residual at base: [0, 0, 0]
+det J = beta**3*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L)/(8*(beta + 1)**2) | dx/deps = -(beta*y_H + beta*y_L + 2*y_H)/((beta + 1)*(y_H + y_L)) | D-_1 = -2*(beta + 1)/(beta**2*(y_H + y_L)) | D-_2 = 2*(2*beta*y_L + y_H + y_L)/(beta**2*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L))
+D-_1-D+_1 = 2*(beta + 1)*(beta*y_H + beta*y_L + 2*y_H)/(beta**2*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L)) | D-_2-D+_2 = 2*(beta*y_H + beta*y_L + 2*y_H)*(2*beta*y_H + y_H + y_L)/(beta**2*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L)**2)
+lab: {'Dp1': -3610/567, 'Dp2': -9025/3969, 'Dm1': -190/81, 'Dm2': 725/567, 'gap1': 760/189, 'gap2': 4700/1323, 'dx': -24/19}
+lab gap1 - |gap2| = 620/1323
+gap1 - gap2 (general) = 2*(beta*y_H + beta*y_L + 2*y_H)*(beta**2*y_H + beta**2*y_L - beta*y_H + 3*beta*y_L - y_H + y_L)/(beta**2*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L)**2)
+Delta* = 760/189 = 4.0211640211640211640 | kappa_c = 21/76 = 0.27631578947368421053 | Delta*/(4 kappa_c) = 14440/3969 = 3.6381960191484001008
+general kappa_c = beta*(y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L)/(2*(beta + 1)*(beta*y_H + beta*y_L + 2*y_H)) 
+ general Lambda (if t*=1) = (beta + 1)**2*(beta*y_H + beta*y_L + 2*y_H)**2/(beta**3*(y_H + y_L)**2*(beta*y_H + beta*y_L + 2*y_L)**2)
+lab: Lambda/c (coefficient of 1/(B*-B)) = 20/49 = 0.408163265306122
+identity b p1 - (2(1+b)r+b+2)p0 - 4(1+b)(1+r) = 0
+(dM-1 - dM0)*b*(..)^2/(2(1+b)) - d^2 p0(yL/d) = 0
+(dM-1 - dM1)*b*(..)^3/(2(1+b)^2) - d^3 p1(yL/d) = 0
+lab r=1/2: p0 = 407/125 ; y0(beta) = -9/38 + 5*sqrt(38)/57
+differences vs the formulas of the text (0 = agree): {'Dm1': 0, 'Dm2': 0, 'gap1': 0, 'dx': 0, 'Q': 0, 'dMm1': 0, 'detJ': None}
+IDENTITY kappa_c*(D-_1-D+_1) - 1/beta = 0
+IDENTITY Lambda_1 - beta*gap1^2/4 = 0
+Lambda_1 as square: sqrt(beta^3 Lambda_1) = (beta + 1)*(beta*y_H + beta*y_L + 2*y_H)/((y_H + y_L)*(beta*y_H + beta*y_L + 2*y_L))
+sign factor of gap1-gap2: beta**2*y_H + beta**2*y_L - beta*y_H + 3*beta*y_L - y_H + y_L  | in r=y_L/d: 2*beta**2*r + beta**2 + 2*beta*r - beta - 1
+y1(beta) = (-beta**2 + beta + 1)/(2*beta*(beta + 1)) | lab y1 = 109/342 | y1 - y0 numerator check: (1+b)^2-2b(1+b) = -(beta - 1)*(beta + 1)
+gap2>0 always: numerator factors (2, [(beta*y_H + beta*y_L + 2*y_H, 1), (2*beta*y_H + y_H + y_L, 1)])
+(W0*) y_L > (1/b-1)B*  <=>  (beta*y_H + beta*y_L - y_H + 3*y_L)/(2*(beta + 1)) > 0 ; lab: 9/19
+Lambda/c general = (beta*y_H + beta*y_L + 2*y_H)**2*(beta*y_H + beta*y_L - y_H + 3*y_L)/(4*beta**2*(y_H + y_L)**2*(beta*y_H + beta*y_L + 2*y_L)**2)
+cross-check vs the two-cohort solver of branch_float_check.py (Part 2: D+=(-6.363,-2.272), D-=(-2.346,1.279), x/|eps|=1.2632):  [-6.36684, -2.27387, -2.34568, 1.27866, 1.26316]
+f(R;B) - f(R;B*) - (B*-B)(1+R)(1+bR) = 0
+f(R;B*) + b B*(R-1/b)(R-r*) = 0
+r* = (beta*y_H + beta*y_L + 2*y_L)/(beta*(y_H - y_L)) | lab: 28/9 | r*-1/b = (beta*y_H + beta*y_L - y_H + 3*y_L)/(beta*(y_H - y_L))
+lim (1+R)(1+bR)/(B*(r*-R)) at R=1/b equals c: 0

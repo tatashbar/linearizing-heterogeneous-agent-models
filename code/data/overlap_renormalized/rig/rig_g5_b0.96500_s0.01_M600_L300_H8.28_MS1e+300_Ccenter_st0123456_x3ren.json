@@ -1,0 +1,101 @@
+{
+ "rigor": "outward rounding (nextafter per op) + arb Tauchen; see mixing_constants/policy_core.py",
+ "center": "center_x3_g5_b0.96500_ren.npz",
+ "gamma": 5.0,
+ "beta": 0.965,
+ "R": 1.03125,
+ "S": 0.01,
+ "HSPEC": "2000:2e-3",
+ "M1": 600.0,
+ "L": 300.0,
+ "MS": 1e+300,
+ "kappa": 0.031213,
+ "H": 8.28,
+ "MTOP": 1588.6196984384712,
+ "states": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "super_pass": true,
+ "sub_pass": true,
+ "per_state": {
+  "0": {
+   "cells": 794177,
+   "m_lo": 0.2670296607905511,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.320803725778923e-05,
+   "min_rel_margin_sub": 2.5190570946742596e-05
+  },
+  "1": {
+   "cells": 794118,
+   "m_lo": 0.3852718676097564,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.311195770525302e-05,
+   "min_rel_margin_sub": 2.5175030406554555e-05
+  },
+  "2": {
+   "cells": 794046,
+   "m_lo": 0.5296932251496788,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.299409625509789e-05,
+   "min_rel_margin_sub": 2.5155800791987204e-05
+  },
+  "3": {
+   "cells": 793957,
+   "m_lo": 0.706089869586176,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.286109722886124e-05,
+   "min_rel_margin_sub": 2.5134043527996752e-05
+  },
+  "4": {
+   "cells": 793850,
+   "m_lo": 0.9215412176311127,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.271289240555866e-05,
+   "min_rel_margin_sub": 2.5109846997883878e-05
+  },
+  "5": {
+   "cells": 793718,
+   "m_lo": 1.184694088382525,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.24710097565373e-05,
+   "min_rel_margin_sub": 2.5083552990690094e-05
+  },
+  "6": {
+   "cells": 793557,
+   "m_lo": 1.5061097305360667,
+   "super_fail": 0,
+   "sub_fail": 0,
+   "super_fail_first": [],
+   "sub_fail_first": [],
+   "min_rel_margin_super": 6.233522675658243e-05,
+   "min_rel_margin_sub": 2.5058355940466015e-05
+  }
+ },
+ "min_rel_margin_super": 6.233522675658243e-05,
+ "min_rel_margin_sub": 2.5058355940466015e-05,
+ "rounding_note": "min relative Euler-test margins (automatic branches excluded). Accumulated rounding ~1e-13. Platform IEEE-754 conformance assumed (rounding model of Section 6)."
+}

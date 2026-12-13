@@ -1,0 +1,51 @@
+{
+ "label": "CERTIFIED (outward-rounded mid-rad enclosures; uses the fake-news lemma and the window and tail lemmas) l^1 closing, fixed-cash-grid economy at P0",
+ "method": "closing inequality of the invertibility certificate with p=1 (the proofs for p in {1,inf} are identical, rows and columns exchanged)",
+ "l1_inputs": {
+  "gamma_T_prime_upper": 0.09058393693436435,
+  "kappa_1_upper": 105.98186654734467,
+  "nu_1_upper": 3.5283466793791955,
+  "R_1": 7.777550844555182e-13,
+  "eps_a": 4.251526250678067e-06,
+  "eta_1_upper": 5.00583221286789e-06,
+  "eta_1_stageB": 5.005832212868288e-06,
+  "rho_window_1_upper": 0.03389260005961441,
+  "rho_beyond_1": 2.8212953561494e-06,
+  "rho_1_specq_upper": 0.03389542135497057,
+  "rho_1_stageB": 0.03389524001750764,
+  "rho_1_used": 0.033895421354970576,
+  "K_rad_colsum_upper": 3.2115687750845964e-06,
+  "sum_a_rad_upper": 1.7942634377832926e-06
+ },
+ "l1_closing": {
+  "N": 300,
+  "beta_1_upper": 3.158936064588907,
+  "lhs_1_upper": 0.10710271234616683,
+  "PASS_1": true,
+  "DFinv_1_upper": 3.53784932294877
+ },
+ "linf_closing_rerun": {
+  "beta_N_inf_upper": 0.727369494155917,
+  "beta_times_sum_upper": 0.011226562230089353,
+  "PASS_inf": true,
+  "DFinv_inf_upper": 0.7356280684445098,
+  "eta_inf_upper": 5.008004130631341e-06,
+  "rho_inf_upper": 0.015425209910926958,
+  "kappa_inf_upper": 47.0967798253729,
+  "nu_inf_upper": 1.6477814404658944,
+  "Re_a_lower_true": 25.877686615121842,
+  "winding": 0,
+  "B5w_ok": true
+ },
+ "input_md5": {
+  "W1J_DF.npz": "3c2d9a62ef42b46bc0c2fca78baf446b",
+  "W1J_band.npz": "da19eaf37d8ccdbaad50f061578ca5f4",
+  "W1J_rho_eps.json": "ad311d9936591e048133f17cf475f0ec",
+  "W1J_eta.json": "781a23dfda31a44a2fe33b15f7ac4632",
+  "closing_test.py": "bc7df2b49f432f508b1933264936536f",
+  "closing_steps.py": "f97cf71bfa7d4a900014502dd0020baf",
+  "interval_linalg.py": "292db0e59ce3b37ec97c3e527da5fc41"
+ },
+ "script_md5": "2235d24f9fe3d92a24c248a9fc456d56",
+ "secs": 7.02
+}

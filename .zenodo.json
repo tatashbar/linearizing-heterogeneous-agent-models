@@ -1,0 +1,232 @@
+{
+  "title": "Linearizing Heterogeneous-Agent Models in Aggregate Shocks: Continuous Income, Finite Grids, and a Closed-Form Laboratory",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>We study when the first-order (MIT-shock, sequence-space Jacobian) linearization of a standard incomplete-markets household block with a borrowing constraint is a valid approximation. The main result is an impossibility theorem, in partial equilibrium (prices held at the steady state), for the household block with finite income grids. With finite-state (for example Tauchen) income, the set of discount factors at which an atom of the stationary distribution sits on a policy kink is countable, its closure is exactly an explicit overlap set, and it is dense in that set; near every such discount factor &beta;&prime;, at every discount factor &beta; outside this set (on at least one side of &beta;&prime;), the second-order remainder constant of the household block in the date-0 wage direction is at least c/|&beta;-&beta;&prime;|, with c &gt; 0 depending on &beta;&prime;. Hence on any interval of the overlap regime there is no locally uniform O(&epsilon;<sup>2</sup>) household-block bound. Computer-assisted proofs (binary64 interval arithmetic with outward widening, under a stated IEEE-754 arithmetic model) show that a standard Tauchen-7 calibration, and the row-renormalized Tauchen-7 chain, which is the n=7 member of the sequence of our Tauchen-to-AR(1) bridge, lie in the overlap regime on whole intervals of discount factors (every real &beta; &isin; [0.93, 0.969] at &gamma;=2 and every real &beta; &isin; [0.95, 0.965] at &gamma;=5, endpoints included; the certified intervals are closed intervals with binary64 endpoints just outside these decimals). Two results delimit the impossibility. With i.i.d. income that has a density of bounded variation, the sequence-space linearization of the household block has a sup-norm remainder O(||h||<sup>2</sup>), uniform in time, with constants that are locally bounded in all parameters; no &ldquo;no-mass-at-the-kink&rdquo; condition, mixing rate or margin is assumed. In a closed-form two-type Huggett laboratory, the second-order error constant of the linearized equilibrium diverges like 1/(1 &minus; &beta;R) as &beta;R &rarr; 1, with the exact limit 14440/3969 at the laboratory parameters. The base result is that the household block is strictly Fr&eacute;chet differentiable at the steady state if and only if no atom lies on the backward kink set. General-equilibrium statements assume invertibility of the sequence-space Jacobian; for an Aiyagari fixed-cash-grid economy at one calibration, a computer-assisted proof (conditional on its stated rounding model) establishes invertibility of the sequence-space Jacobian on &#8467;<sup>1</sup>, &#8467;<sup>2</sup> and &#8467;<sup>&infin;</sup>, together with a bound on its inverse in an adapted norm, which is the invertibility hypothesis of a stochastic first-order statement that we state as a conjecture; a further computer-assisted proof, conditional on a stated arithmetic and implementation hypothesis (Hypothesis AM), establishes the strict differentiability of its household block along price paths, so the implicit-function theorem applies to that economy, qualitatively only (the validity radius it certifies is vacuous). For persistent income we prove a linearization theorem under a transversality condition (T), and a bridge from row-renormalized Tauchen grids to a truncated AR(1) limit, whose quantitative parts also assume (T) at the limit. We give a sufficient condition for (T), which a ball-arithmetic computation verifies at one calibration for every persistence &rho; &isin; [0, 0.168] (computer-assisted); and computer-assisted proofs, under a stated arithmetic model (Hypothesis F), establish (T) at each of the seven single values &rho;=0.90, 0.92, 0.93, 0.94, 0.95, 0.96 and 0.97, for one calibration each, with a continuous truncated AR(1) kernel (stationary s.d. 0.2; not Tauchen-7). We do not establish it at any other value of &rho; (no interval in &rho; above 0.168 is claimed, and &rho;=0.91 is not certified); persistence above 0.97 is open.</p><p>The Python programs, the small data and certificate files and the saved outputs are at https://github.com/tatashbar/linearizing-heterogeneous-agent-models, in the folder code/, whose README gives the command, run time and required data of each program; the large data files (about 0.4 GB: the centres and combined bounds of the transversality certificates and the Jacobian enclosures of the grid economy) are in the file linearizing_ha_models_data.zip of this record, described in DATA.md. The programs check the exact constants and inequalities of the laboratory in rational arithmetic; certify the overlap regime of the two Tauchen-7 chains, the mixing constants, the invertibility of the sequence-space Jacobian of the grid economy and the transversality condition (T) by binary64 interval arithmetic with outward widening and Arb ball arithmetic, under the arithmetic models stated in the text; check the sufficient condition for (T) at low persistence in ball arithmetic; and give floating-point evaluations that the text marks as numerical. The proofs establish the results; the programs check the computed statements.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of Grok (SpaceXSI) inside his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the theorems, the computer-assisted proofs, the programs and the first version of the text were obtained with Grok; separate checks, made with Claude Fable 5.2 (Anthropic), went through the proofs, reran the programs, compared the numbers with the saved outputs, searched for earlier work and led to corrections (statements restated where the proofs give less, among them the stochastic first-order statement, now a conjecture; certified intervals rounded outward and stated for the stored binary64 values; the arithmetic labels and models of the computer-assisted results; the program attributions; and the credits to earlier work). The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to separate AI-assisted checks of the arguments, with corrections where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: text, data and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "heterogeneous agents",
+    "linearization",
+    "sequence-space Jacobian",
+    "borrowing constraint",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1093/restud/rdab002",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2017.10.006",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/696046",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2118417",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3982/ECTA17434",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/745015",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jmoneco.2026.103895",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3386/w31744",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3386/w35311",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2018.01.002",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-1-4612-1426-7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2019.104978",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/050645968",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s40324-019-00186-x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2022.105496",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jmoneco.2014.08.005",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2026.105390",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1162/rest_a_01122",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2951526",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0165-1889(93)90024-M",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1257/aer.20160042",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/250034",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/j.1468-0262.2005.00614.x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00199-018-1167-z",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2020.105003",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/1.9780898717716",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-981-13-7669-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2005.02.001",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2313800",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2139/ssrn.3250651",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2008.08.010",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-94-017-1247-7_7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S096249291000005X",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/1468-0262.00165",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/j.1468-0262.2005.00642.x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0165-1889(03)00043-5",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2017.09.002",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/noti1276",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.03730",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2139/ssrn.4871716",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3982/QE740",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "v1.0"
+}

@@ -1,0 +1,68 @@
+beta,yH,yL = 9/10 3/2 1/2  B* = 9/38  dR0/dB(B*) = 7220/729
+Jv =
+⎡-63                                     ⎤
+⎢────     0      0    -19/9   -1      0  ⎥
+⎢ 95                                     ⎥
+⎢                                        ⎥
+⎢       -63                              ⎥
+⎢9/38   ────     0    -10/9  -19/9   -1  ⎥
+⎢        95                              ⎥
+⎢                                        ⎥
+⎢              -63                       ⎥
+⎢  0    9/38   ────     0    -10/9  -19/9⎥
+⎢               95                       ⎥
+⎢                                        ⎥
+⎢-108                                    ⎥
+⎢─────    0      0    19/9     1      0  ⎥
+⎢ 95                                     ⎥
+⎢                                        ⎥
+⎢       -108                             ⎥
+⎢-9/38  ─────    0    10/9   19/9     1  ⎥
+⎢        95                              ⎥
+⎢                                        ⎥
+⎢              -108                      ⎥
+⎢  0    -9/38  ─────    0    10/9   19/9 ⎥
+⎣               95                       ⎦
+Jp (columns eps, delta) =
+⎡       -532 ⎤
+⎢-38/9  ─────⎥
+⎢        81  ⎥
+⎢            ⎥
+⎢  0    -38/9⎥
+⎢            ⎥
+⎢  0    -38/9⎥
+⎢            ⎥
+⎢        532 ⎥
+⎢  0     ─── ⎥
+⎢        81  ⎥
+⎢            ⎥
+⎢20/9   38/9 ⎥
+⎢            ⎥
+⎣  0    38/9 ⎦
+pattern () det -250047/857375
+   constraints [('M0', '1444*de/81 + 152*ed/21'), ('M1', '1444*de/81 + 2785*ed/441'), ('M2', '1444*de/81 + 9025*ed/6174'), ('delta', 'de')]
+   nonzero feasible rays [(-1444/81, 152/21), (1, 0)]
+pattern (0,) det -3969/2375
+   constraints [('a0', '-28*de/9 - 24*ed/19'), ('M1', '1178*de/567 - 5*ed/63'), ('M2', '48431*de/3969 - 725*ed/882'), ('delta', 'de')]
+   nonzero feasible rays [(-28/9, 24/19), (-1, 0)]
+pattern (1,) det -176337/90250
+   constraints [('M0', '267140*de/25191 + 4366*ed/933'), ('a1', '-7448*de/2799 - 5570*ed/5909'), ('M2', '605758*de/176337 - 23750*ed/6531'), ('delta', 'de')]
+   nonzero feasible rays []
+pattern (2,) det -176337/90250
+   constraints [('M0', '1444*de/81 + 152*ed/21'), ('M1', '267140*de/25191 + 112130*ed/19593'), ('a2', '-7448*de/2799 - 475*ed/2177'), ('delta', 'de')]
+   nonzero feasible rays []
+pattern (0, 1) det -17073/2375
+   constraints [('a0', '-7030*de/2439 - 6549*ed/5149'), ('a1', '-1178*de/2439 + 5*ed/271'), ('M2', '1537138*de/153657 - 200*ed/271'), ('delta', 'de')]
+   nonzero feasible rays []
+pattern (0, 2) det -2799/250
+   constraints [('a0', '-28*de/9 - 24*ed/19'), ('M1', '-72200*de/25191 + 710*ed/2799'), ('a2', '-5098*de/2799 + 725*ed/5909'), ('delta', 'de')]
+   nonzero feasible rays []
+pattern (1, 2) det -41841/4750
+   constraints [('M0', '4308896*de/376569 + 52894*ed/13947'), ('a1', '-98420*de/41841 - 112130*ed/88331'), ('a2', '-31882*de/41841 + 3750*ed/4649'), ('delta', 'de')]
+   nonzero feasible rays []
+pattern (0, 1, 2) det -3439/125
+   constraints [('a0', '-5968*de/1629 - 79341*ed/65341'), ('a1', '1900*de/1629 - 355*ed/3439'), ('a2', '-4258*de/1629 + 12600*ed/65341'), ('delta', 'de')]
+   nonzero feasible rays []
+kappa_c*c = 133/54  (C-pattern boundary ray eps/delta should be -kappa_c*c)
+LAB CHECK PASSED
+sample: 40/40 parameter points pass; fails: []

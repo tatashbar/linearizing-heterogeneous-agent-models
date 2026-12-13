@@ -1,0 +1,16 @@
+elayer_float runs/centre_r95.npz NREF=6000 NZG=2401 eta=1000000000.0
+ eps=0: float margin min|da*/de| = 0.03089 (e-units) at z=-0.3745; min|da*/dz| = 0.02072 (z-units) at z=-0.3845; relevant z in [-0.6000,+0.6000] (2401 pts); a*(z) crosses b near z=-0.0350
+ A1 = int|d_z p| : max 12.138; c* range on relevant set [0.5748,1.3507]
+ c(w e(z'),z') range over z' in [-zbar,zbar]: [0.5384,1.3690]  (max c' for the c->xi conversion)
+ eps=1e-05: lower bound min|da*/de| = 0.03085 at z=-0.3745; min|da*/dz| = 0.02070 at z=-0.3845 (relevant pts 2401)
+ eps=3e-05: lower bound min|da*/de| = 0.03078 at z=-0.3740; min|da*/dz| = 0.02065 at z=-0.3845 (relevant pts 2401)
+ eps=1e-04: lower bound min|da*/de| = 0.03054 at z=-0.3740; min|da*/dz| = 0.02049 at z=-0.3845 (relevant pts 2401)
+ eps=3e-04: lower bound min|da*/de| = 0.02984 at z=-0.3735; min|da*/dz| = 0.02004 at z=-0.3840 (relevant pts 2401)
+ eps=1e-03: lower bound min|da*/de| = 0.02740 at z=-0.3715; min|da*/dz| = 0.01844 at z=-0.3820 (relevant pts 2401)
+ eps=2e-03: lower bound min|da*/de| = 0.02389 at z=-0.3680; min|da*/dz| = 0.01613 at z=-0.3785 (relevant pts 2401)
+ eps=3e-03: lower bound min|da*/de| = 0.02035 at z=-0.3635; min|da*/dz| = 0.01379 at z=-0.3745 (relevant pts 2401)
+ eps=5e-03: lower bound min|da*/de| = 0.01314 at z=-0.3500; min|da*/dz| = 0.00901 at z=-0.3635 (relevant pts 2401)
+ eps=1e-02: lower bound min|da*/de| = 0.00000 at z=-0.4065; min|da*/dz| = 0.00000 at z=-0.4065 (relevant pts 2401)
+ eps_0 (bound hits 0) = 7.984e-03;  eps_half (e-bound = .0375 = s_T/2) = 0.000e+00; eps_.03 (e-bound = .03, 'good') = 2.549e-04
+ => residual targets r* = eps/100 (Lemma Co, factor 1/(1-bR)=100): r*_0 = 7.98e-05, r*_half = 0.00e+00, r*_.03 = 2.55e-06 (xi-units)
+ wall 1.3s

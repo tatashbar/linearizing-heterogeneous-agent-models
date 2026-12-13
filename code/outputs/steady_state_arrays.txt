@@ -1,0 +1,4 @@
+wrote W1J_ss_from_tight_check.npz (temporary folder)
+md5 0c426d60c2567e2a956acbd036c0c472
+certified W1J_ss.npz md5 0c426d60c2567e2a956acbd036c0c472 (expected 0c426d60c2567e2a956acbd036c0c472)
+BYTE-IDENTICAL to certified W1J_ss.npz

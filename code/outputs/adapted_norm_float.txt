@@ -1,0 +1,4 @@
+||Delta(DF)||_e1 (1000x1000, float) = 267.3700 ; of which row0+col0 = 117.3768
+float X=DF_1000^-1: ||X||_inf=0.0677 ||X||_1=0.0677 V(X)[rows<=500]=0.0699 ||Delta X||_e1=0.0823
+float bound ||X||_inf+||X||_1(1+||Delta DF||_e1 ||X||_inf) = 1.3597
+with certified-style uppers (.7356, 3.538): 700.12

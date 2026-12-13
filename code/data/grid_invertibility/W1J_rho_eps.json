@@ -1,0 +1,9 @@
+{
+ "eps_a": 4.251526250678067e-06,
+ "rho_beyond_inf": 2.8212953561494e-06,
+ "rho_beyond_1": 2.8212953561494e-06,
+ "T_c": 1000,
+ "M": 999,
+ "provenance": "jacobian_enclosure.py: eps_a by the tail lemma with certified majorants f=ell-bar (+lam_g), g=p-bar (+L2' W3 Y theta1); rho_beyond = tau (window lemma: outside the DF window every K entry is pure tail; K^J row T_c vanishes)",
+ "label": "CERTIFIED (outward-rounded mid-rad enclosures, rounding model of the invertibility certificate; uses the fake-news lemma and the window and tail lemmas), fixed-cash-grid economy at P0"
+}

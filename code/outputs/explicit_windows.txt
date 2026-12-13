@@ -1,0 +1,16 @@
+beta*Rbar-1 = 0
+eps_minus check: 0
+eps_plus check: 0
+B/beta vs (d-2B)/2 diff = -(2*B*beta + 2*B - beta*y_H + beta*y_L)/(2*beta)
+phi(R)-R numerator vs f: 0
+B* = 9/38
+B= 1/5  eps_-= 7/157 = 0.044585987  eps_+= 63/137 = 0.45985401  min(eps_+,B)
+B= 9/40  eps_-= 3/203 = 0.014778325  eps_+= 9/91 = 0.098901099  min(eps_+,B)
+B= 47/200  eps_-= 7/3007 = 0.0023279016  eps_+= 63/4637 = 0.013586370  min(eps_+,B)
+lim eps_-/(B*-B): (beta + 1)*(y_H + y_L)/(2*y_H)
+lim eps_+/(B*-B): (beta**2*y_H + beta**2*y_L + 2*beta*y_H + 2*beta*y_L + y_H + y_L)/(y_H - y_L)
+lab: lim eps_-/rho = 27/190  kappa_c= 21/76
+lab: lim eps_+/rho = 81/100
+Rss= 0.858377458927 R1= 0.854396174945 aA1,aB1= 0.39800000 0 R2= 0.857623803635
+R_60-Rss= -9.8766e-42  max R_t= 0.8583774589  1/beta= 1.111111111
+L(1) slack c_A2-beta R2 c_A1 = 0.45759610  L(0) slack c_B1-beta R1 c_B0= 0.45884018

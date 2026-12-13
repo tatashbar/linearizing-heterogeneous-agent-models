@@ -1,0 +1,7 @@
+2 0.96 0.96 s_lo 19.3857 max_l 0.62397 min_u 18.7378 gap 18.1138 pass True nreq 73
+2 0.9599 0.9601 s_lo 19.2825 max_l 0.62508 min_u 18.6332 gap 18.0081 pass True nreq 73
+2 0.95 0.965 s_lo 11.305 max_l 0.68362 min_u 10.591 gap 9.9074 pass True nreq 73
+2 0.93 0.969 s_lo 3.6385 max_l 0.73916 min_u 3.0488 gap 2.3096 pass True nreq 73
+5 0.96 0.96 s_lo 27.5859 max_l 0.72915 min_u 27.0606 gap 26.3314 pass True nreq 73
+5 0.9599 0.9601 s_lo 27.5327 max_l 0.72964 min_u 27.0064 gap 26.2768 pass True nreq 73
+5 0.95 0.965 s_lo 22.6921 max_l 0.75421 min_u 22.0838 gap 21.3296 pass True nreq 73

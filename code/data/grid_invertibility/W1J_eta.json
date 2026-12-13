@@ -1,0 +1,50 @@
+{
+ "label": "CERTIFIED (outward-rounded mid-rad enclosures, rounding model of the invertibility certificate; uses the fake-news lemma and the window and tail lemmas), fixed-cash-grid economy at P0",
+ "M": 999,
+ "T_c": 1000,
+ "eps_a": 4.251526250678067e-06,
+ "tau": 2.8212953561494e-06,
+ "tau_band": 4.207238074343003e-06,
+ "sum_rad_k": 1.794263437783691e-06,
+ "eta_N": {
+  "148": {
+   "eta_N_inf": 4.8211251096700545e-06,
+   "eta_N_1": 4.788312021050639e-06,
+   "eta_N_inf_from_D": 3.9498620031748365e-06
+  },
+  "200": {
+   "eta_N_inf": 4.943807916851807e-06,
+   "eta_N_1": 4.930636752493548e-06,
+   "eta_N_inf_from_D": 4.057457748611291e-06
+  },
+  "300": {
+   "eta_N_inf": 5.00800413063174e-06,
+   "eta_N_1": 5.005832212868288e-06,
+   "eta_N_inf_from_D": 4.111702930608552e-06
+  },
+  "500": {
+   "eta_N_inf": 5.019780504558684e-06,
+   "eta_N_1": 5.019714877833457e-06,
+   "eta_N_inf_from_D": 4.1210582342859805e-06
+  }
+ },
+ "rho_N": {
+  "148": {
+   "rho_N_inf": 0.8555408349661475,
+   "rho_N_1": 1.8796086919038149
+  },
+  "200": {
+   "rho_N_inf": 0.21609498822823364,
+   "rho_N_1": 0.4749014362560524
+  },
+  "300": {
+   "rho_N_inf": 0.015424897356872433,
+   "rho_N_1": 0.033895240017507634
+  },
+  "500": {
+   "rho_N_inf": 8.455561984163293e-05,
+   "rho_N_1": 0.00017608036770614928
+  }
+ },
+ "definitions": "eta_N = sum_{|k|<=M} rad_k + ||K_rad,N||_p (rad(DF)+rad(a_{t-u}) on [0,N)^2); eps_a = sum_{|k|>=T_c}|a_k| separately; rho_N = window-lemma hybrid (|K^J|^up outside the N-window) + tau"
+}

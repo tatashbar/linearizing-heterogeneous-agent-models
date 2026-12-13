@@ -1,0 +1,2 @@
+centre NZ=401 NA=2800 NQ=1200 AMAX=60.0: it=609 last sup|dC|=9.81e-13 wall 80.4s; history 25:6.0e-04 75:2.5e-05 125:3.4e-06 175:6.6e-07 225:1.4e-07 275:2.9e-08 325:6.2e-09 375:1.3e-09 425:2.8e-10 475:5.9e-11 525:1.3e-11 575:2.7e-12
+ a*(z) nodes: min -0.37840 max 0.03128; max diff -4.54e-05 (negative = decreasing)

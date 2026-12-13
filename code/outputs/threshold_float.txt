@@ -1,0 +1,8 @@
+rho=0.050: Cbar=0.0954 Q=1.6867 kappa=0.0848 min[w e - c*'bound]=+0.4479 at z=-0.600 s_T z-units=+0.4343 e-units=+0.8068
+rho=0.100: Cbar=0.2333 Q=1.7951 kappa=0.1804 min[w e - c*'bound]=+0.3261 at z=-0.600 s_T z-units=+0.3162 e-units=+0.5873
+rho=0.150: Cbar=0.4638 Q=1.9792 kappa=0.2984 min[w e - c*'bound]=+0.1266 at z=-0.600 s_T z-units=+0.1228 e-units=+0.2281
+rho=0.200: Cbar=1.2616 Q=2.6334 kappa=0.5293 min[w e - c*'bound]=-0.6003 at z=-0.600 s_T z-units=-0.5821 e-units=-1.0814
+rho=0.22: C recursion diverges
+rho=0.25: C recursion diverges
+rho=0.3: C recursion diverges
+rho_T (sharpened lemma, float) = 0.1688
