@@ -121,7 +121,7 @@ hypotheses for one grid economy and of (T) at seven single values of the persist
   in closed intervals with binary64 endpoints that contain the stated decimal windows and 0.96, and the (T)
   certificates use beta = 24/25 and R = 33/32 exactly; and it rests on the arithmetic model it names
   (the rounding model of Section 6.2 or of Appendix A.10, Hypothesis AM, Hypothesis F). That the programs implement the
-  enclosures as stated was checked by tests and by reading, not by formal verification.
+  enclosures as stated was checked by tests and by inspection of the code, not by formal verification.
 - The laboratory results are for one closed-form economy; the stochastic first-order statement is a conjecture; the
   general-equilibrium results for the grid economy are qualitative (the validity radius is vacuous in size).
 - (T) is not established at rho = 0.91, above 0.97, or at any value other than those listed; the constants of the
@@ -175,8 +175,8 @@ modeling tool, Economic Modeling Studio ("The Studio"), https://github.com/tatas
 the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage,
 decided which results to pursue and set the standards of verification. Under that direction the theorems, the
 computer-assisted proofs, the programs and the first version of the text were obtained with Grok; separate checks,
-made with Claude Fable 5.2 (Anthropic), went through the proofs, reran the programs, compared the numbers with the
-saved outputs, searched for earlier work and led to corrections (statements restated where the proofs give less,
+made with Claude Fable 5.2 (Anthropic), covered the proofs, the programs, the agreement of the numbers with the
+saved outputs and the credits to earlier work, and led to corrections (statements restated where the proofs give less,
 among them the stochastic first-order statement, now a conjecture; certified intervals rounded outward and stated
 for the stored binary64 values; the arithmetic labels and models of the computer-assisted results; the program
 attributions; and the credits to earlier work). The author has read the statements of the results and followed the overall structure of the proofs, but has not
