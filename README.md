@@ -179,9 +179,7 @@ made with Claude Fable 5.2 (Anthropic), covered the proofs, the programs, the ag
 saved outputs and the credits to earlier work, and led to corrections (statements restated where the proofs give less,
 among them the stochastic first-order statement, now a conjecture; certified intervals rounded outward and stated
 for the stored binary64 values; the arithmetic labels and models of the computer-assisted results; the program
-attributions; and the credits to earlier work). The author has read the statements of the results and followed the overall structure of the proofs, but has not
-checked every argument line by line. The line-by-line verification was delegated to separate AI-assisted checks of
-the arguments, with corrections where needed. The author is responsible for the content and for any errors. The
+attributions; and the credits to earlier work). The author is responsible for the content and for any errors. The
 results have not yet been peer reviewed. See the section of that name in the paper.
 
 ## Licence
